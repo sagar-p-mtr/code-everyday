@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, sum;
+
+    cout << "Enter first number: ";
+    cin >> a;
+
+    cout << "Enter second number: ";
+    cin >> b;
+
+    sum = a + b;
+
+    cout << "\nAddition Result\n";
+    cout << "----------------\n";
+    cout << "First Number: " << a << endl;
+    cout << "Second Number: " << b << endl;
+    cout << "Sum: " << sum << endl;
+
+    if (sum > 0) {
+        cout << "The sum is positive." << endl;
+    } else if (sum < 0) {
+        cout << "The sum is negative." << endl;
+    } else {
+        cout << "The sum is zero." << endl;
+    }
+
+    cout << "\nProgram executed successfully!" << endl;
+
+    return 0;
+}
