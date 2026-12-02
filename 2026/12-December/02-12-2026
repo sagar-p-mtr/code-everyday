@@ -1,0 +1,45 @@
+
+#include <iostream>
+using namespace std;
+
+class Student {
+private:
+    string name;
+    int rollNo;
+    float marks;
+
+public:
+    void getDetails() {
+        cout << "Enter student name: ";
+        cin >> name;
+
+        cout << "Enter roll number: ";
+        cin >> rollNo;
+
+        cout << "Enter marks: ";
+        cin >> marks;
+    }
+
+    void displayDetails() {
+        cout << "\nStudent Details\n";
+        cout << "Name: " << name << endl;
+        cout << "Roll No: " << rollNo << endl;
+        cout << "Marks: " << marks << endl;
+    }
+
+    void checkResult() {
+        if (marks >= 35)
+            cout << "Result: Pass";
+        else
+            cout << "Result: Fail";
+    }
+};
+
+int main() {
+    Student s;
+    s.getDetails();
+    s.displayDetails();
+    s.checkResult();
+
+    return 0;
+}
