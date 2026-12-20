@@ -1,0 +1,38 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, original, digit;
+    int fact, sum = 0;
+
+    cout << "Enter a number: ";
+    cin >> n;
+
+    original = n;
+
+    while (n > 0) {
+        digit = n % 10;
+        fact = 1;
+
+        for (int i = 1; i <= digit; i++) {
+            fact = fact * i;
+        }
+
+        sum = sum + fact;
+        n = n / 10;
+    }
+
+    cout << "\nOriginal Number: " << original;
+    cout << "\nSum of factorials: " << sum;
+
+    if (sum == original) {
+        cout << "\nIt is a Strong Number.";
+    }
+    else {
+        cout << "\nIt is not a Strong Number.";
+    }
+
+    cout << "\nProgram executed successfully.";
+
+    return 0;
+}
