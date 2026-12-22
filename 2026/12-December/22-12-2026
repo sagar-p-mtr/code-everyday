@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, sum = 0;
+    cout << "Enter a number: ";
+    cin >> n;
+
+    int temp = n;
+
+    while (temp > 0) {
+        int digit = temp % 10;
+        sum += digit * digit;
+        temp /= 10;
+    }
+
+    cout << "Sum of squares: " << sum << endl;
+
+    if (sum % 2 == 0)
+        cout << "Even number";
+    else
+        cout << "Odd number";
+
+    return 0;
+}
